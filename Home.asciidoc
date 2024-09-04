@@ -1,0 +1,40 @@
+Welcome to the simple herobrine mod wiki!
+
+here you will find all the info about the mod.
+
+the tools:
+
+image::<img width="451" alt="the tools" src="https://github.com/user-attachments/assets/8eba3f16-8297-442a-a141-9bea486b5aa0">[tools image]
+
+the herobrine tools are made of herobrine blocks dropped by herobrine which makes them a bit rare 🎮
+
+and have a durability of 250.
+
+herobrine:
+
+herobrine is the main part of the mod herobrine does 5 health points of damage and won't spawn naturally to avoid too many of them because I don't know how to only spawn one.
+when killed herobrine drops a block of herobrine which can be used to make villagers profession a herobriner!
+
+
+Block of herobrine:
+
+the block of herobrine can be used to craft herobrine tools but because the mod is beta I will change that soon
+(a picture of the tools is above)
+
+
+herobriner:
+
+a herobriner is a villager in the mod that sells tools, herobrine spawn eggs and herobrine blocks
+but they have the texture of herobrine so they might look a bit cursed because the texture of them is the herobrine texture with a farmer hat.
+
+
+
+about:
+
+
+knarfy and cringygull's herobrine videos inspired me to make the mod.
+
+engoy the mod and bye.
+
+
+
