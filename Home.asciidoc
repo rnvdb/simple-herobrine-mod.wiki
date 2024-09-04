@@ -4,7 +4,7 @@ here you will find all the info about the mod.
 
 the tools:
 
-image::<img width="451" alt="the tools" src="https://github.com/user-attachments/assets/8eba3f16-8297-442a-a141-9bea486b5aa0">[tools image]
+image::<img width="451" src="https://github.com/user-attachments/assets/8eba3f16-8297-442a-a141-9bea486b5aa0">[tools image]
 
 the herobrine tools are made of herobrine blocks dropped by herobrine which makes them a bit rare 🎮
 
