@@ -18,7 +18,7 @@ when killed herobrine drops a block of herobrine which can be used to make villa
 
 Block of herobrine:
 
-the block of herobrine can be used to craft herobrine tools but because the mod is beta I will change that soon
+the block of herobrine can be used for a bit of spooky decoration and can be used to get a herobriner villager.
 (a picture of the tools is above)
 
 
@@ -26,6 +26,12 @@ herobriner:
 
 a herobriner is a villager in the mod that sells tools, herobrine spawn eggs and herobrine blocks
 but they have the texture of herobrine so they might look a bit cursed because the texture of them is the herobrine texture with a farmer hat.
+
+NEW herobrine ore and ingot:
+
+the herobrine ore cand be found from Y level 1-100 and drops a herobrine gem when mined
+
+and can be crafted into herobrine armour and tools also a block of herobrine
 
 
 
